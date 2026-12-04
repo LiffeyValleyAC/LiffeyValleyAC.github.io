@@ -11,7 +11,7 @@ results:
     category: M75
     note: 🥇M75
   - place: 22
-    name: Jen Preston
+    name: Jennifer Preston
     time: 18.50.00
     category: FS
     note:

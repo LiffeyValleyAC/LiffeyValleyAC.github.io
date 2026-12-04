@@ -41,7 +41,7 @@ results:
     handicap: 4m 10s
     actual_time: 11m 45s
   - place: 8
-    name: Jen Preston
+    name: Jennifer Preston
     finish_time: 15m 55s
     handicap: 4m 15s
     actual_time: 11m 40s

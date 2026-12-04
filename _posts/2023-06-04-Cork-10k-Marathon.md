@@ -13,7 +13,7 @@ David Mitchell 3.38.43
 
 10km
 Dave Carroll 34.52
-Jen Preston 39.39
+Jennifer Preston 39.39
 Conor Galvin 38.33
 
 Some excellent performances! Well done all.

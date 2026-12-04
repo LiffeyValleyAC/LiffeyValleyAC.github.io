@@ -155,7 +155,7 @@ results:
     time: 24m27s
     club: Raheny Shamrock A.C.
   - place: 38
-    name: Jen PRESTON
+    name: Jennifer Preston
     time: 24m46s
     club: Liffey Valley A.C.
   - place: 39

@@ -86,7 +86,7 @@ location: Carlow, Co. Carlow
          style="width: 100%; height: auto;">
   </a>
   <figcaption style="font-size: 1.2em">
-    Jen Preston
+    Jennifer Preston
   </figcaption>
 </figure>
 

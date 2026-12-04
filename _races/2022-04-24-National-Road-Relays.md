@@ -15,7 +15,7 @@ results:
     time: 11.55
     category: FS
   - place: 10
-    name: Jen Preston
+    name: Jennifer Preston
     time: 05.37
     category: FS
   - place: 25

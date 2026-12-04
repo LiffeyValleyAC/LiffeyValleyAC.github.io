@@ -17,4 +17,4 @@ The club continued its fine record in this race by finishing in the bronze medal
 position with Pierce also scoring on the winning Dublin team.
 
 The Womens team finished in 6th place overall with Sile Carroll 16th Sinead
-McDonald 21st, Jen Preston 33rd and Eimerar Nic An Baird 38th.
+McDonald 21st, Jennifer Preston 33rd and Eimerar Nic An Baird 38th.

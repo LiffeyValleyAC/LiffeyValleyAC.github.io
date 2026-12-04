@@ -92,7 +92,7 @@ results:
     category: F
     time: 16m14s
   - place: 18
-    name: Jen PRESTON
+    name: Jennifer Preston
     club: Liffey Valley A.C.
     category: F
     time: 16m14s

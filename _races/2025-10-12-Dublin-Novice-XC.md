@@ -17,7 +17,7 @@ results:
     category: Novice Women
     note: BIB 5404 🥇 Women Team!
   - place: 3
-    name: Jen Preston
+    name: Jennifer Preston
     time: 14.56
     category: Novice Women
     note: BIB 5403 🥇 Women Team!

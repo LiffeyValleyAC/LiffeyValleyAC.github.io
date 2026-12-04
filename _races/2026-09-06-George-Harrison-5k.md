@@ -12,7 +12,7 @@ results:
     actual_time: 19.34
     note: LVAC 5km 🥇
   - place: 2
-    name: Jen Preston
+    name: Jennifer Preston
     finish_time: 19.55
     handicap: 2.00
     actual_time: 17.55

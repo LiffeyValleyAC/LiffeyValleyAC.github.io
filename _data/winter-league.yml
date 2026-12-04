@@ -939,7 +939,7 @@
           plus10: '0'
           total: '146'
     - place: '22'
-      name: Jen Preston
+      name: Jennifer Preston
       races:
         - cake-race: '34'
           club-xc: '0'
@@ -1313,7 +1313,7 @@
 "2018":
   results:
     - place: '1'
-      name: Jen Preston
+      name: Jennifer Preston
       races:
         - cake-race: '53'
           club-xc: '42'

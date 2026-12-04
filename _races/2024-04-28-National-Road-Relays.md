@@ -15,7 +15,7 @@ results:
     time: 12.00.0
     category: FS - Liffey Valley "A" 2 laps
   - place: 15
-    name: Jen Preston
+    name: Jennifer Preston
     time: 5.39.0
     category: FS - Liffey Valley "A" 1 lap
   - place: 22

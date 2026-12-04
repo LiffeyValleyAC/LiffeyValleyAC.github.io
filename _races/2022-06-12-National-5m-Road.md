@@ -6,7 +6,7 @@ latitude: 53.3522291
 longitude: -6.3214874
 results:
   - place: 3
-    name: Jen Preston
+    name: Jennifer Preston
     time: 30.58
     category: FS
   - place: 8

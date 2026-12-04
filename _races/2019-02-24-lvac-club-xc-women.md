@@ -13,7 +13,7 @@ results:
     name: Eimear Nic An Bhaird
     time: 19m 26s
   - place: 3
-    name: Jen Preston
+    name: Jennifer Preston
     time: 19m 58s
   - place: 4
     name: Sinead McDonald

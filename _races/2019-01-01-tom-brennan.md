@@ -351,7 +351,7 @@ results:
     category: M50
     time: 19m29s
   - place: 70
-    name: Jen PRESTON
+    name: Jennifer Preston
     club: Liffey Valley AC
     category: FS
     time: 19m33s

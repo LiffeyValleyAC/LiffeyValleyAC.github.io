@@ -19,7 +19,7 @@ results:
     time: 16.42
     category: Novice Women
   - place: 33
-    name: Jen Preston
+    name: Jennifer Preston
     time: 16.44
     category: Novice Women
   - place: 54

@@ -7,7 +7,7 @@ On June 12th, we saw some fantastic club performances at the Athletics Ireland N
 
 🥈Men Senior Team 
 🥉Women Senior Team
-🥉Jen Preston FS 
+🥉Jennifer Preston FS 
 🥇Tom O Connor M60 
 🥈Rachel Murphy M40  
 🥈Arnaud Benjacar M50  

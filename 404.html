@@ -197,6 +197,27 @@ permalink: /404.html
       color: rgba(255,255,255,0.55);
     }
 
+    .lvac-404__animation-toggle {
+      padding: 0;
+      border: 0;
+      background: transparent;
+      cursor: pointer;
+    }
+    .lvac-404__animation-toggle:focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 4px;
+    }
+
+    /* Explicit playback overrides both this page and the site's reduced-motion rule. */
+    .lvac-404[data-animation="playing"] .lvac-404__track-wrap * {
+      animation-duration: 0.6s !important;
+      animation-iteration-count: infinite !important;
+      animation-play-state: running !important;
+    }
+    .lvac-404[data-animation="paused"] .lvac-404__track-wrap * {
+      animation-play-state: paused !important;
+    }
+
     @media (prefers-reduced-motion: reduce) {
       .lvac-404__track,
       .lvac-404__runner-body,
@@ -205,7 +226,7 @@ permalink: /404.html
       .lvac-404__leg-back,
       .lvac-404__leg-front,
       .lvac-404__dust {
-        animation: none !important;
+        animation-play-state: paused !important;
       }
     }
   </style>
@@ -222,13 +243,13 @@ permalink: /404.html
       flag and forgot to tell the club. <strong>No PB here</strong>, but there's a much better route back to base.
     </p>
 
-    <div class="lvac-404__track-wrap">
-      <div class="lvac-404__track"></div>
-      <svg class="lvac-404__dust" viewBox="0 0 46 10">
+    <div class="lvac-404__track-wrap" id="lvac-404-animation">
+      <div class="lvac-404__track" aria-hidden="true"></div>
+      <svg class="lvac-404__dust" viewBox="0 0 46 10" aria-hidden="true">
         <ellipse cx="23" cy="5" rx="20" ry="4"/>
       </svg>
-      <div class="lvac-404__runner">
-        <svg viewBox="0 0 96 112">
+      <button class="lvac-404__runner lvac-404__animation-toggle" type="button" aria-label="Play animation" title="Play animation" disabled>
+        <svg viewBox="0 0 96 112" aria-hidden="true">
           <g class="lvac-404__runner-body">
             <!-- back leg -->
             <g class="lvac-404__leg-back">
@@ -256,7 +277,7 @@ permalink: /404.html
             </g>
           </g>
         </svg>
-      </div>
+      </button>
     </div>
 
     <a class="lvac-404__cta" href="/">
@@ -269,3 +290,27 @@ permalink: /404.html
     <p class="lvac-404__foot">Or head to the <a href="/races" style="color:#f6c915;">Races</a> page to find your next PB.</p>
   </div>
 </div>
+
+<script>
+  (function () {
+    var page = document.querySelector('.lvac-404');
+    var button = page.querySelector('.lvac-404__animation-toggle');
+    var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    function setPlaying(playing) {
+      page.setAttribute('data-animation', playing ? 'playing' : 'paused');
+      var label = playing ? 'Pause animation' : 'Play animation';
+      button.setAttribute('aria-label', label);
+      button.setAttribute('title', label);
+    }
+
+    setPlaying(!reducedMotion.matches);
+    button.disabled = false;
+    button.addEventListener('click', function () {
+      setPlaying(page.getAttribute('data-animation') !== 'playing');
+    });
+    reducedMotion.addEventListener('change', function () {
+      setPlaying(!reducedMotion.matches);
+    });
+  }());
+</script>

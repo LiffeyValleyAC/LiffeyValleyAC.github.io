@@ -16,7 +16,7 @@ results:
     category: 800m Women Grade D
     note: 
   - place: 5
-    name: Jen Preston
+    name: Jennifer Preston
     time: 11.30.82
     category: 3000m Women Grade B
     note: 

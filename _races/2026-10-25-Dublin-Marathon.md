@@ -11,7 +11,7 @@ results:
     category: M45
     note: BIB 1872
   - place: 1095
-    name: Jen Preston
+    name: Jennifer Preston
     time: 03.00.38
     category: WS PB
     note: BIB 450

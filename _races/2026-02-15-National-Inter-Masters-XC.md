@@ -141,7 +141,7 @@ results:
     distance: 4km
     note: BIB 582
   - place: 26
-    name: Jen Preston
+    name: Jennifer Preston
     time: 19.48
     category: Inter Women
     distance: 4km

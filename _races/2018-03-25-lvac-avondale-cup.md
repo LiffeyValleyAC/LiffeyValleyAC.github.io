@@ -22,7 +22,7 @@ results:
     handicap: "3m 30s"
     actual_time: "26m 04s [2nd]"
   - place: 4
-    name: Jen Preston
+    name: Jennifer Preston
     finish_time: "29m 57s"
     handicap: "3m 15s"
     actual_time: "26m 42s [3rd]"

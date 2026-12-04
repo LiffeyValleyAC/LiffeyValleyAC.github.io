@@ -51,7 +51,7 @@ results:
     category: F40
     note:
   - place: 33
-    name: Jen Preston
+    name: Jennifer Preston
     time: 19.15
     category: FS
     note:

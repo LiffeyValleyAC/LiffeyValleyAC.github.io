@@ -25,7 +25,7 @@ results:
     distance: 5km
     note: 🥇1° Women Inter Team
   - place: 7
-    name: Jen Preston
+    name: Jennifer Preston
     finish_time: 22.08
     category: W Inter
     distance: 5km

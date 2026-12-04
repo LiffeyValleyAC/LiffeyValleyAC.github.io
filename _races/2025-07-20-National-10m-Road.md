@@ -41,7 +41,7 @@ results:
     category: M45
     note: BIB 294
   - place: 237
-    name: Jen Preston
+    name: Jennifer Preston
     time: 01.09.39
     category: FS
     note: BIB 557

@@ -15,7 +15,7 @@ results:
     time: 20.23
     category: Inter Women
   - place: 19
-    name: Jen Preston
+    name: Jennifer Preston
     time: 21.17
     category: Inter Women
   - place: 20

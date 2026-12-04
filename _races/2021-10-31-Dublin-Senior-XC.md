@@ -15,7 +15,7 @@ results:
     time: 22.23.0
     category: Senior Women
   - place: 39
-    name: Jen Preston
+    name: Jennifer Preston
     time: 24.04.0
     category: Senior Women
   - place: 43

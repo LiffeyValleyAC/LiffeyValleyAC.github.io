@@ -26,7 +26,7 @@ results:
     category: 1 mile Women Grade C1
     note:
   - place: 7
-    name: Jen Preston
+    name: Jennifer Preston
     time: 11.03.44
     category: 3000m Women Grade ABC1
     note:

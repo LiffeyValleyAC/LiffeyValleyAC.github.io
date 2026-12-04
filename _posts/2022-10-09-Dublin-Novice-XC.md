@@ -9,7 +9,7 @@ It was great to see so many athletes out representing the club in very blustery 
 
 Thanks as always to the officials for organising and to our club supporters for bringing along the tent and cheering the athletes along around the course.
 
-5th Women's Team led home by Jen Preston in 7th position.
+5th Women's Team led home by Jennifer Preston in 7th position.
 
 5th Men's Team with Mark Naylor first home in 22nd position.
 

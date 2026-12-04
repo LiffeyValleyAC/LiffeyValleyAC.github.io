@@ -30,7 +30,7 @@ Sile Muldowney and Sinead McDonald came in 3rd and 4th in the Grade AB1
 up-and-coming Sinead is soon going to be challenging the tactical prowess
 of our lead runner Sile. Watch this space!
 
-Jen Preston had a strong run in the B grade race and Brigid O'Reilly is
+Jennifer Preston had a strong run in the B grade race and Brigid O'Reilly is
 pushing ahead in her first ever track season in the  C grade race. Both
 of these runners have improved substantially over the track season, in all
 sorts of conditions and undoubtedly this will hold them in good stead for

@@ -51,7 +51,7 @@ ID	DATE	LOCATION	RACE NAME	SURFACE	ORGANISATION	PLACE	ATHLETE	CATEGORY	GENDER	GR
 1113	15/12/2018	"Dog Pond, Phoenix Park"	LVAC Cake Race	Road	LVAC	1	Hilary McDonnell		Women		27:06.0		Finish 00:27:36.00 | Handicap 00:00:30.00 | Check distance														
 1115	06/01/2019	"St Annes Park, Raheny"	Dublin Masters Cross Country Men	XC	Dublin	39	Ciaran Reilly	Master	Men	M40	23:33.0		Check distance														
 1116	06/01/2019	"St Annes Park, Raheny"	Dublin Masters Cross Country Women	XC	Dublin	69	Maeve Walsh	Master	Women	W40	14:13.0		Check distance														
-1117	13/01/2019	"Gowran, Co Kilkenny"	Leinster Intermediate Cross Country Women	XC	Leinster	18	Jen Preston	Intermediate	Women		16:14.0		Check distance														
+1117	13/01/2019	"Gowran, Co Kilkenny"	Leinster Intermediate Cross Country Women	XC	Leinster	18	Jennifer Preston	Intermediate	Women		16:14.0		Check distance														
 1120	24/02/2019	Phoenix Park	LVAC Mens Cross Country Championships	XC	LVAC	1	Peter Arthur	Club Championships	Men		24:01.0		Check distance														
 1121	24/02/2019	Phoenix Park	LVAC Womens Cross Country Championships	XC	LVAC	1	Sile Carroll	Club Championships	Women		19:22.0		Check distance														
 1122	24/03/2019	Phoenix Park	LVAC Avondale Cup	Road	LVAC	1	Ger Feely		Women		29:15.0		Finish 00:34:00.00 | Handicap 00:04:45.00 | Check distance														
@@ -75,7 +75,7 @@ ID	DATE	LOCATION	RACE NAME	SURFACE	ORGANISATION	PLACE	ATHLETE	CATEGORY	GENDER	GR
 1158	24/04/2022	"Raheny, Dublin"	National Road Relays	Road	National	10	Mollie O'Donnell		Women		05:50.0		Check distance														
 1160	30/04/2022	"Gowran, Co Kilkenny"	Leinster Inter & Master Road Championships	Road	Leinster	1	Lea Fulcher	Intermediate	Women	M45	19:39.0		Check distance														
 1185	25/09/2022	"Stamullen, Co. Meath"	Star of the Sea AC 32nd Annual Cross Country	XC	Club Races	18	Siobhan Nugent		Women		13:11.0		Check distance														
-1187	09/10/2022	"Tymon Park, Dublin"	Dublin Novice XC	XC	Dublin	7	Jen Preston	Novice	Women		16:00.0		Check distance														
+1187	09/10/2022	"Tymon Park, Dublin"	Dublin Novice XC	XC	Dublin	7	Jennifer Preston	Novice	Women		16:00.0		Check distance														
 1188	16/10/2022	"Abbottstown, Dublin"	Autumn Open International Cross Country Festival	XC	International	35	Sile Carroll	Intermediate	Women		24:02.0		Check distance														
 1189	23/10/2022	"Bellurgan Park, Carlingford Road, Dundalk (Eircode A91 FP86)."	Leinster Novice Cross Country Championships	XC	Leinster	27	Ciara Broderick Farrell	Novice	Women		18:43.0		Check distance														
 1191	06/11/2022	"Citywest Hotel Leisure Centre, Dublin"	Dublin Senior Cross Country Championships	XC	Dublin	15	Sile Carroll	Senior	Women		24:40.0		Check distance														

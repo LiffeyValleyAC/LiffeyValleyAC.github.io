@@ -8,7 +8,7 @@ incorporates the Myles Cullen and George Harrison memorial trophies was a
 keenly contested event with many battles taking places in both races.
 
 Aileen Gittens led home the women's race in a time of 19:45 followed by 
-Síle Carrroll. Jen Preston completed the medal winners, claiming her first
+Síle Carrroll. Jennifer Preston completed the medal winners, claiming her first
 ever club medal. Lauryn Sullivan was the winner of the George Harrison trophy.
 
 Peter Arthur claimed victory in the men's race, a clear winner in 34:00 with

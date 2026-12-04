@@ -21,7 +21,7 @@ title: Club 5k & 10k Road Championships and George Harrison and Myles Cullen Tro
 
 <b><u>Women’s 5km</u></b> – <a href="/races/2026-09-06-George-Harrison-5k" target="_blank" rel="noopener noreferrer">5k Results</a><br>
 🥇 Elle O'Driscoll<br>
-🥈 Jen Preston<br>
+🥈 Jennifer Preston<br>
 🥉 Cliodhna Tutty Bardon<br>
 
 <p></p>

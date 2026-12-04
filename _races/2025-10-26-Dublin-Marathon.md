@@ -16,7 +16,7 @@ results:
     category: F35
     note: BIB 2294 W35 1° Dublin and 5° Leinster
   - place: 1425
-    name: Jen Preston
+    name: Jennifer Preston
     time: 03.04.56
     category: FS
     note: BIB 1494 Debut Marathon!

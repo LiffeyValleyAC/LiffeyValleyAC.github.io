@@ -7,7 +7,7 @@ A huge congratulations to all <b>14 Liffey Valley AC athletes</b> who took on th
 
 Over <b>19,100 runners</b> lined up for the 42.2 km challenge, with the race starting at 8:45 AM. Conditions were challenging, with a cold and windy morning, strong gusty westerly winds and occasional showers, while temperatures reached around 10-12°C during the day. Despite the weather, thousands of enthusiastic spectators lined Dublin's streets, creating another unforgettable marathon atmosphere!<br><br>
 
-Leading the way for <b>Liffey Valley AC</b> was <b>Simon Monds</b>, delivering a fantastic sub-three-hour performance in <b>2:57:35</b>! He was closely followed by <b>Jen Preston</b>, our first female finisher in an impressive <b>3:00:38</b>, and <b>Neil Duffy</b>, who crossed the line in <b>3:01:25</b>.<br><br>
+Leading the way for <b>Liffey Valley AC</b> was <b>Simon Monds</b>, delivering a fantastic sub-three-hour performance in <b>2:57:35</b>! He was closely followed by <b>Jennifer Preston</b>, our first female finisher in an impressive <b>3:00:38</b>, and <b>Neil Duffy</b>, who crossed the line in <b>3:01:25</b>.<br><br>
 
 Other strong performances included <b>Jason McGlone (3:10:07)</b>, <b>Michael Ferreira (3:17:24)</b>, <b>Katie Barry (3:18:32)</b>, <b>Patrick Doyle (3:27:16)</b> and <b>Conor McAvoy (3:30:59)</b>.<br><br>
 

@@ -7,7 +7,7 @@ longitude: -6.3214874
 distance: "4km (ESTIMATED, Source: Dublin Novice women reported as 4k; standard novice women distance)"
 results:
   - place: 7
-    name: Jen Preston
+    name: Jennifer Preston
     time: 16.00
     category: FS
   - place: 10

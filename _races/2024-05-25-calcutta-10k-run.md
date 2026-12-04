@@ -7,7 +7,7 @@ longitude: -6.282313534485086
 
 results:
   - place: 3
-    name: Jen Preston
+    name: Jennifer Preston
     time: 41m 28s
     category: FS
     note: 

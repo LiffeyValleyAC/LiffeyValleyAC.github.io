@@ -5,7 +5,7 @@ location: Dunboyne, Co. Meath
 
 It was a fantastic day of racing for Liffey Valley at the <a href="https://www.instagram.com/athleticsleinster/" target="_blank" rel="noopener noreferrer">Athletics Leinster</a> Intermediate and Masters XC Championships in Dunboyne.
 
-Our Intermediate Women had a strong race to win bronze🥉in the Team race, led home by Sinead McDonald (10th), with Mollie O'Donnell (23rd), Jen Preston (27th) and Siobhan Nugent (32nd) the scoring four, with Rachel Murphy (33rd) just missing out.
+Our Intermediate Women had a strong race to win bronze🥉in the Team race, led home by Sinead McDonald (10th), with Mollie O'Donnell (23rd), Jennifer Preston (27th) and Siobhan Nugent (32nd) the scoring four, with Rachel Murphy (33rd) just missing out.
 
 Our intermediate men's team fought hard and finished 6th in a competitive race. 
 

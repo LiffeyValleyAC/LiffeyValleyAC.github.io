@@ -16,7 +16,7 @@ results:
     category: 1500m Women Grade C1
     note:
   - place: 3
-    name: Jen Preston
+    name: Jennifer Preston
     time: 5.08.71
     category: 1500m Women Grade C1
     note:

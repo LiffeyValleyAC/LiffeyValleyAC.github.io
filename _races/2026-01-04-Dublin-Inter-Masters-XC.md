@@ -137,7 +137,7 @@ results:
     category: W Inter
     note: 🥈 2° Team W Inter
   - place: 5
-    name: Jen Preston
+    name: Jennifer Preston
     finish_time: 11.28
     category: W Inter
     note: 🥈 2° Team W Inter

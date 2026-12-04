@@ -6,7 +6,7 @@ latitude: 53.3522291
 longitude: -6.3214874
 results:
   - place: 4
-    name: Jen Preston
+    name: Jennifer Preston
     time: 5.08.31
     category: 1500m Women Grade B1
     note: 

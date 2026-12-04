@@ -6,7 +6,7 @@ longitude: -6.318000
 date: 2025-09-13 11:30
 results:
   - place: 1
-    name: Jen Preston
+    name: Jennifer Preston
     finish_time: 19.41
     handicap: 
     actual_time: 
