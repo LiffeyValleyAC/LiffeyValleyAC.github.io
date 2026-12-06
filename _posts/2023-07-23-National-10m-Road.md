@@ -3,7 +3,7 @@ title: National 10 Mile Road Championships - Individual Gold and Team Silver Med
 location: Phoenix Park, Dublin
 ---
 
-Congratulations to our Senior Men who finshed second Senior Team at the National 10 Mile Road Championships held in the Phoenix Park on a soggy wet July morning. Lead home by🥈Pierce Geoghegan (54.01 new PB) in 15th place,🥈Geoffrey Alexandre (56.40 new PB) in 26th,and 🥇Sergey Dolgy (57.18) in 31st for a combined team time of 02.47.59 which was 5.26 mins behind the winning club Donore Harriers AC and 46 seconds ahead of Leevale AC. 
+Congratulations to our Senior Men who finshed second Senior Team at the National 10 Mile Road Championships held in the Phoenix Park on a soggy wet July morning. Lead home by🥈Pierce Geoghegan (54.01 new PB) in 15th place,🥈Geoffrey Alexandre (56.40 new PB) in 26th,and 🥇Sergei Dolgy (57.18) in 31st for a combined team time of 02.47.59 which was 5.26 mins behind the winning club Donore Harriers AC and 46 seconds ahead of Leevale AC. 
 
 Our Womens +35 Team put in a superb performance to finish 5th Team.
 

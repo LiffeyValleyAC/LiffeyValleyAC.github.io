@@ -1,0 +1,68 @@
+/* Reusable blue table design extracted from the Winter League 2027 schedule.
+   Wrap <table class="lvac-table-blue"> in .lvac-table-blue-scroll on narrow screens. */
+.lvac-table-blue-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 15px 0;
+}
+
+.lvac-table-blue-scroll:focus-visible {
+  outline: 2px solid #FCD50D;
+  outline-offset: 2px;
+}
+
+/* Keep native table layout inside the scrolling wrapper, overriding the
+   theme's mobile display:block rule only for tables using this class. */
+table.lvac-table-blue,
+.content table.lvac-table-blue {
+  display: table;
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  min-width: 36rem;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  border-radius: 12px;
+  overflow: hidden;
+  background: linear-gradient(145deg, #1a1a2e 0%, #16213e 100%);
+  border: 2px solid #2F318D;
+  font-family: Consolas, monospace;
+}
+
+.lvac-table-blue > thead > tr {
+  background: linear-gradient(145deg, #2F318D 0%, #1e3a8a 100%);
+}
+
+.lvac-table-blue > thead > tr > th {
+  border: none;
+  padding: 14px 10px;
+  text-align: center;
+  color: #FCD50D;
+  font-weight: bold;
+  border-bottom: 3px solid #FCD50D;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+  box-shadow: inset 0 -2px 5px rgba(0,0,0,0.3);
+}
+
+.lvac-table-blue > tbody > tr:nth-child(odd) {
+  background: linear-gradient(145deg, #252545 0%, #1a1a35 100%);
+}
+
+.lvac-table-blue > tbody > tr:nth-child(even) {
+  background: linear-gradient(145deg, #2a2a4a 0%, #1f1f3a 100%);
+}
+
+.lvac-table-blue > tbody > tr > td {
+  padding: 14px 10px;
+  text-align: center;
+  color: #fff;
+  border-bottom: 1px solid rgba(252,213,13,0.3);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.05);
+}
+
+.lvac-table-blue a {
+  color: #FCD50D;
+  font-weight: bold;
+}
+
+

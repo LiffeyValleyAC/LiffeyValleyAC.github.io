@@ -3,7 +3,7 @@ title: LVAC Men Win All Ireland 5 Mile Road Championships.
 location: Phoenix Park, Dublin
 ---
 
-Congratulations to our Senior Men who are All Ireland Winners for the 1st time. Lead home by🥇Geoffrey Alexandre (26.36) in 9th,🥇Mark Naylor (26.37) in 10th,🥇Pierce Geoghegan (26.59) in 12th and 🥇Sergey Dolgy (23.79) in 18th for a combined team time of 01.47.49 which was 3 mins ahead of Crusaders AC in 2nd and Donore Harriers AC a further 3 mins behind in 3rd. Our top 4 athletes were ably supported by another 6 squad members, with 5 setting their own personal bests on a very warm and humid morning.
+Congratulations to our Senior Men who are All Ireland Winners for the 1st time. Lead home by🥇Geoffrey Alexandre (26.36) in 9th,🥇Mark Naylor (26.37) in 10th,🥇Pierce Geoghegan (26.59) in 12th and 🥇Sergei Dolgy (23.79) in 18th for a combined team time of 01.47.49 which was 3 mins ahead of Crusaders AC in 2nd and Donore Harriers AC a further 3 mins behind in 3rd. Our top 4 athletes were ably supported by another 6 squad members, with 5 setting their own personal bests on a very warm and humid morning.
 
 Congratulations also to individual medal winners with🥇Pat Collins winning the All Ireland M75 title. 
 
