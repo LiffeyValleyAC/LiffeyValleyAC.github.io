@@ -1,5 +1,5 @@
 ---
-title: Strong Performances at the National Novice XC
+title: LVAC Performances at the National Novice XC
 location: Abbottstown, Co. Dublin
 ---
 <p>The <strong>123.ie National Novice Cross Country Championships</strong>
@@ -38,7 +38,7 @@ Farnon and Orla Gordon.</p>
     <tr><td>100</td><td>Orla Gordon</td><td>19:29</td><td>75</td></tr>
   </tbody>
 </table>
-
+<br>
 <h3>🏃‍♂️ Novice Men – 6km</h3>
 
 <p>In the men's race, Antoine Daubigny was the first LVAC athlete
@@ -64,7 +64,7 @@ with Sergey Dolgy and Matthew Blyth completing the men's team.</p>
     <tr><td>131</td><td>James Foley</td><td>24:42</td><td>266</td></tr>
     <tr><td>132</td><td>Neil Duffy</td><td>24:43</td><td>264</td></tr>
     <tr><td>133</td><td>Joseph McDermott</td><td>24:47</td><td>267</td></tr>
-    <tr><td>150</td><td>Sergey Dolgy</td><td>25:58</td><td>263</td></tr>
+    <tr><td>150</td><td>Sergei Dolgy</td><td>25:58</td><td>263</td></tr>
     <tr><td>152</td><td>Matthew Blyth</td><td>26:24</td><td>261</td></tr>
   </tbody>
 </table>
