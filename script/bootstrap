@@ -5,5 +5,8 @@ set -e
 
 echo "Installing Gems"
 bundle config set path 'vendor/bundle'
-ARCHFLAGS="-arch x86_64" bundle install || exit 1
+if [[ "$(uname -s)" == "Darwin" && "$(uname -m)" == "x86_64" ]]; then
+  export ARCHFLAGS="-arch x86_64"
+fi
+bundle install
 
