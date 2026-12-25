@@ -37,7 +37,7 @@ results:
     category: WS
     note: 3rd Club Grade "B" Senior
   - place: 69
-    name: Cliodhna Tutty-Bardon
+    name: Cliodhna Tutty Bardon
     time: 31.39
     category: WS
     note: 3rd Club Grade "B" Senior

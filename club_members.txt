@@ -243,3 +243,9 @@ Mohamed Cadimi	M
 Mollie O'Driscoll	W
 Joseph McDermott	M
 Bébhinn Ní Chiosáin	W
+Katie Barry	W
+Mohamed Cadimi	M
+Joseph McDermott	M
+Mick Fanning	M
+Dave Tilley	M
+Rory Kelly	M

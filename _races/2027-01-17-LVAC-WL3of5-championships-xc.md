@@ -1,7 +1,7 @@
 ---
 title: LVAC 3/5 Cross Country Championships (WL Cup)
 location: Dog Pond, Phoenix Park
-date: 2027-01-19 11:30
+date: 2027-01-17 11:30
 latitude: 53.3522291
 longitude: -6.3214874
 distance: Women 5k, Men 10k

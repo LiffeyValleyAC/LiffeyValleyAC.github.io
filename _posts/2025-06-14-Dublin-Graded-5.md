@@ -25,7 +25,7 @@ Sign up early and we’ll see you on the track! 💥🔥
     </tr>
   </thead>
   <tbody>
-    <tr style="border-bottom: 1px solid #ccc;"><td style="text-align: right;">🥈2</td><td style="padding: 0px 10px;">Cliodhna Tutty-Bardon</td><td style="text-align: right;">10:59.39 min</td><td style="padding: 0px 20px;">3000m Women C</td></tr>
+    <tr style="border-bottom: 1px solid #ccc;"><td style="text-align: right;">🥈2</td><td style="padding: 0px 10px;">Cliodhna Tutty Bardon</td><td style="text-align: right;">10:59.39 min</td><td style="padding: 0px 20px;">3000m Women C</td></tr>
     <tr style="border-bottom: 1px solid #ccc;"><td style="text-align: right;">5</td><td style="padding: 0px 10px;">Siobhán Nugent</td><td style="text-align: right;">11:24.42 min</td><td style="padding: 0px 20px;">3000m Women C</td></tr>
     <tr style="border-bottom: 1px solid #ccc;"><td style="text-align: right;">8</td><td style="padding: 0px 10px;">David Carroll</td><td style="text-align: right;">8:53.63 min⌚</td><td style="padding: 0px 20px;">3000m Men A2</td></tr>
     <tr style="border-bottom: 1px solid #ccc;"><td style="text-align: right;">8</td><td style="padding: 0px 10px;">Matthew Blyth</td><td style="text-align: right;">11:36.50 min⌚</td><td style="padding: 0px 20px;">3000m Men D</td></tr>

@@ -34,7 +34,7 @@ results:
     note: BIB 1111
 
   - place: 232
-    name: Elle Odriscoll
+    name: Elle O'Driscoll
     time: 17.57
     category: FS
     national: DUB FS
@@ -55,7 +55,7 @@ results:
     note: BIB 860 | 2nd 🥈 Team M35+ 
 
   - place: 341
-    name: Cliodhna Bardon
+    name: Cliodhna Tutty Bardon
     time: 18.58
     category: FS
     national: DUB FS

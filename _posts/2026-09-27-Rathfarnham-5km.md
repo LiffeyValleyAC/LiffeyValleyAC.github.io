@@ -27,7 +27,7 @@ Our club results were: 👇🏼<br><br>
 <strong>Elle O'Driscoll</strong> 232nd overall - 17.57<br>
 <strong>Joseph Whittle</strong> 268th overall - 18.25<br>
 <strong>Neil Duffy</strong> 270th overall - 18.28 - 🥈 Team M35+<br>
-<strong>Cliodhna Bardon</strong> 341st overall - 18.58<br>
+<strong>Cliodhna Tutty Bardon</strong> 341st overall - 18.58<br>
 <strong>Patrick Doyle</strong> 438th overall - 19.51<br>
 <strong>Dearbhaile Rooney</strong> 468th overall - 20.07<br>
 <strong>Peter Bowe</strong> 455th overall - 20.14<br>

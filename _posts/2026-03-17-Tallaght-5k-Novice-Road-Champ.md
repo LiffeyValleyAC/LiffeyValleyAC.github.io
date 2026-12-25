@@ -24,7 +24,7 @@ location: Tallaght, Co. Dublin.
 <p>
   There were also fantastic <strong>age category performances</strong> 👏:<br>
   <strong>Eddie McGrath</strong> secured <strong>3rd place in M55</strong> 🥉<br>
-  <strong>Margaret O’Friel</strong> took <strong>3rd place in F60</strong> 🥉<br>
+  <strong>Margaret O'Friel</strong> took <strong>3rd place in F60</strong> 🥉<br>
   <strong>Pat Collins</strong> led the way with an outstanding
   <strong>1st place in M70</strong> 🥇, followed by<br>
   <strong>Joe Cooper</strong> in <strong>3rd place</strong> 🥉.

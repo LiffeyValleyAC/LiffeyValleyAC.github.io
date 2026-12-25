@@ -42,7 +42,7 @@ July was filled with track and road races. On **July 3rd**, at the **Corkbeg 4 M
 
 ### August 2025
 
-August featured national championships and club races. On **August 2nd**, at the **153rd National Senior Championships**, David Carroll competed in the 800m. On **August 9th**, at the **Dambusters 10 Mile, 10K, 5K Club Trip** in Northern Ireland, Luke Ryder (2nd in 5k M40), Rebecca McLoughlin (7th in 5k F), Mark Naylor (1st in 10k M), and Sarah Curran (20th in 10k F) achieved excellent results. On **August 16th**, at the **Frank Duffy 10 Mile Road Race**, Ellen Cronin (102nd) and Orla Gordon (149th) competed. On **August 30th**, at the **Tullamore Half Marathon**, Mollie O'Donnell (141st), Ciara Broderick Farrell (180th), and Cliodhna Tutty-Bardon (200th) achieved good times.
+August featured national championships and club races. On **August 2nd**, at the **153rd National Senior Championships**, David Carroll competed in the 800m. On **August 9th**, at the **Dambusters 10 Mile, 10K, 5K Club Trip** in Northern Ireland, Luke Ryder (2nd in 5k M40), Rebecca McLoughlin (7th in 5k F), Mark Naylor (1st in 10k M), and Sarah Curran (20th in 10k F) achieved excellent results. On **August 16th**, at the **Frank Duffy 10 Mile Road Race**, Ellen Cronin (102nd) and Orla Gordon (149th) competed. On **August 30th**, at the **Tullamore Half Marathon**, Mollie O'Donnell (141st), Ciara Broderick Farrell (180th), and Cliodhna Tutty Bardon (200th) achieved good times.
 
 ### September 2025
 

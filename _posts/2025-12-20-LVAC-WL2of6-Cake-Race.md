@@ -61,7 +61,7 @@ The following list shows the <strong>top three finishers</strong> based on <stro
 Race 1 began with a perfectly level playing field, as all 31 runners earned the same points. Race 2, with 41 participants, quickly reshaped the standings and began to separate the field, revealing early trends and momentum shifts 🔍.
 
 🚀 **Big Movers After Race 2:**
-Several athletes who competed in both races made strong jumps thanks to standout performances. **Brigid Long** surged to the top of the leaderboard, while **Paddy Reilly** and **Margaret O’Friel** also made decisive moves upward 📈. **Paul Balfe**, **Geoffrey Alexandre**, and **Donal Iremonger** strengthened their overall positions by backing up Race 1 participation with solid Race 2 results.
+Several athletes who competed in both races made strong jumps thanks to standout performances. **Brigid Long** surged to the top of the leaderboard, while **Paddy Reilly** and **Margaret O'Friel** also made decisive moves upward 📈. **Paul Balfe**, **Geoffrey Alexandre**, and **Donal Iremonger** strengthened their overall positions by backing up Race 1 participation with solid Race 2 results.
 
 🔄 Runners such as **Pat Collins**, **Una Reilly**, **Antonio Lorente**, and **Simon Monds** showed consistency by racing both events and steadily accumulating points 💪. Early commitment is already proving valuable in the overall standings.
 
@@ -73,7 +73,7 @@ Several athletes who competed in both races made strong jumps thanks to standout
 * 🔥 **Paddy Reilly**: climbed sharply into **2nd place**, showing early title-contending form
   *(+24 places, 26th ➜ 2nd)*
 
-* 📈 **Margaret O’Friel**: moved decisively into the **top 3** with a strong and consistent performance
+* 📈 **Margaret O'Friel**: moved decisively into the **top 3** with a strong and consistent performance
   *(+25 places, 28th ➜ 3rd)*
 
 * ⬆️ **Paul Balfe**: jumped into the **top 5**, capitalising on an excellent Race 2 run
@@ -104,7 +104,7 @@ The following athletes made their **first appearance in Race 2**, immediately ad
 * 🆕 **Bernard O'Sullivan**
 * 🆕 **Maeve Gilmartin**
 * 🆕 **Orla Gordon**
-* 🆕 **John Cillen**
+* 🆕 **John Cullen**
 
 Despite missing Race 1, many of these runners immediately positioned themselves competitively in the standings, proving it’s never too late to get involved 💥.
 
@@ -112,7 +112,7 @@ Despite missing Race 1, many of these runners immediately positioned themselves 
 🏁 The league is only just getting started! 🌟 Whether you’ve raced once, twice, or haven’t lined up yet, there is still plenty of time to join in, score points, and climb the leaderboard.
 Every race counts, so lace up, show up, and be part of the Winter League journey! ❄️🔥
 
-  Leaderboard LVAC WL 2025-2026 after Race 2 of 6: <a href="/news/2025/11/15/Winter-League-Presentation/" target="_blank" rel="noopener noreferrer">INFO</a><span>&ensp;|&ensp;</span><a href="/assets/results/winter-league-2025-2026/LVAC Winter League 2025-2026 - WL 2 of 6.pdf" target="_blank" rel="noopener noreferrer">PDF</a><span>&ensp;|&ensp;</span><a href="/assets/results/winter-league-2025-2026/LVAC Winter League 2025-2026 - WL 2 of 6_page-0001.jpg" target="_blank" rel="noopener noreferrer">JPG</a>
+  Leaderboard LVAC WL 2025-2026 after Race 2 of 5: <a href="/news/2025/11/15/Winter-League-Presentation/" target="_blank" rel="noopener noreferrer">INFO</a><span>&ensp;|&ensp;</span><a href="/assets/results/winter-league-2025-2026/LVAC Winter League 2025-2026 - WL 2 of 6.pdf" target="_blank" rel="noopener noreferrer">PDF</a><span>&ensp;|&ensp;</span><a href="/assets/results/winter-league-2025-2026/LVAC Winter League 2025-2026 - WL 2 of 6_page-0001.jpg" target="_blank" rel="noopener noreferrer">JPG</a>
 
 <a href="/races/2025-12-20-LVAC-WL2of6-Cake-Race/" target="_blank" rel="noopener noreferrer">Race Results</a>
 

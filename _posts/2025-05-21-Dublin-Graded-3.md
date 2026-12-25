@@ -7,7 +7,7 @@ A huge thank you to all <b>Liffey Valley Athletic Club</b> athletes who particip
 
 <p>
   A special congratulations to <b>Pierce Geoghegan</b> on his remarkable victory in the 10000m, his <b>first-ever Dublin Championship title</b>! 🥇<br>
-  Kudos as well to <b>Cliodhna Tutty-Bardon</b> and <b>Mollie O'Donnell</b> for securing <b>first</b> and <b>second place</b> in their respective 1-mile races. 🏃‍♀️✨<br>
+  Kudos as well to <b>Cliodhna Tutty Bardon</b> and <b>Mollie O'Donnell</b> for securing <b>first</b> and <b>second place</b> in their respective 1-mile races. 🏃‍♀️✨<br>
   <b>Outstanding performances all around!</b> 🎉
 </p>
 
@@ -24,7 +24,7 @@ A huge thank you to all <b>Liffey Valley Athletic Club</b> athletes who particip
   </thead>
   <tbody>
     <tr style="border-bottom: 1px solid #ccc;"><td style="padding: 0px 10px 0px 0px; text-align: right;">🥈2</td><td style="padding: 0px 10px;">Mollie O'Donnell</td><td style="text-align: right;">5:23.98 min</td><td style="padding: 0px 20px;">1 Mile Women B</td></tr>
-    <tr style="border-bottom: 1px solid #ccc;"><td style="padding: 0px 10px 0px 0px; text-align: right;">🥇1</td><td style="padding: 0px 10px;">Cliodhna Tutty-Bardon</td><td style="text-align: right;">5:36.63 min</td><td style="padding: 0px 20px;">1 Mile Women C</td></tr>
+    <tr style="border-bottom: 1px solid #ccc;"><td style="padding: 0px 10px 0px 0px; text-align: right;">🥇1</td><td style="padding: 0px 10px;">Cliodhna Tutty Bardon</td><td style="text-align: right;">5:36.63 min</td><td style="padding: 0px 20px;">1 Mile Women C</td></tr>
     <tr style="border-bottom: 1px solid #ccc;"><td style="padding: 0px 10px 0px 0px; text-align: right;">🥈2</td><td style="padding: 0px 10px;">Dearbhaile Rooney</td><td style="text-align: right;">6:12.23 min</td><td style="padding: 0px 20px;">1 Mile Women D</td></tr>
     <tr style="border-bottom: 1px solid #ccc;"><td style="padding: 0px 10px 0px 0px; text-align: right;">🥉3</td><td style="padding: 0px 10px;">Orla Gordon</td><td style="text-align: right;">6:13.42 min</td><td style="padding: 0px 20px;">1 Mile Women D</td></tr>
     <tr style="border-bottom: 1px solid #ccc;"><td style="padding: 0px 10px 0px 0px; text-align: right;">🥇1</td><td style="padding: 0px 10px;">Pierce Geoghegan</td><td style="text-align: right;">32:51.62 min</td><td style="padding: 0px 20px;">10000m Men</td></tr>
